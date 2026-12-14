@@ -1,0 +1,2 @@
+# PostgreSQL driver; the binary extra avoids requiring a local libpq build.
+psycopg[binary]>=3.2,<4
